@@ -1,0 +1,16 @@
+# Ignore the entire data folder
+data/
+
+# Ignore all image files anywhere in the repo
+*.jpg
+*.png
+
+# Ignore all .csv files anywhere in the repo
+*.csv
+
+# Ignore virtual environment
+venv_yolo/ 
+
+# ignore some pytorch models
+last2.pt
+best2.pt
